@@ -1,0 +1,4 @@
+.env
+chroma_nestle_hr/
+__pycache__/
+.DS_Store
