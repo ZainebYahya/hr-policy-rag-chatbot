@@ -1,0 +1,11 @@
+langchain
+langchain-openai
+openai
+langchain-community
+PyPDF
+faiss-cpu
+chromadb
+tiktoken
+langchain-chroma
+langchain_experimental
+gradio
